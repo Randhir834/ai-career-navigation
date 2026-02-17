@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://careerinsight.app/sitemap.xml
+
+# Disallow private/auth routes
+Disallow: /api/
+Disallow: /profile
+
+# Crawl rate
+Crawl-delay: 10
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /profile
+
+# Bing specific
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /profile
